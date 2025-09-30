@@ -1,0 +1,9 @@
+
+Flask
+pdfplumber
+pdf2image
+pytesseract
+openpyxl
+pandas
+vosk
+camelot-py[cv]

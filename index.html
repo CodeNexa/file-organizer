@@ -1,0 +1,22 @@
+
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Nasi — PDF → Excel</title></head>
+<body style="font-family: Arial, sans-serif; background:#f7fff7; padding:20px;">
+  <div style="max-width:800px;margin:auto;background:white;padding:20px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.06)">
+    <h1 style="color:#0a7">Nasi — PDF → Excel</h1>
+    <p>Upload a large bank PDF and select language for OCR/STT. We'll extract all tables and return a single Excel sheet.</p>
+    <form method="post" enctype="multipart/form-data">
+      <input type="file" name="pdf_file" accept="application/pdf" required><br><br>
+      <label>Select language for OCR/STT:</label><br>
+      <select name="lang">
+        <option value="en">English</option>
+        <option value="sw">Swahili</option>
+      </select><br><br>
+      <button type="submit" style="background:#0a7;color:white;padding:10px 16px;border:none;border-radius:8px">Convert</button>
+    </form>
+    <hr>
+    <p style="color:#444">Tip: enable Camelot in the code (requires Java + ghostscript) for highly-structured bank PDFs.</p>
+  </div>
+</body>
+</html>
